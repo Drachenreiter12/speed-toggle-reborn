@@ -1,0 +1,11 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-12-20
+  Features:
+    - Factorio 2.1 remake of Speed Toggle / Casper's Speed Toggle (originally by 59thCasper).
+    - Replaced direct character_running_speed_modifier writes with invisible movement stickers (target_movement_modifier).
+    - Speed multiplier now stacks cleanly with exoskeletons, tiles, research, and mods such as DoingThingsByHand without ever being overwritten or reset when walking speed updates.
+    - Added shortcut bar toggle button synced with active speed boost state.
+    - Added optional reset-to-level-1 hotkey and configurable notification style (chat, flying text, or none).
+    - Automatically preserves toggled speed across respawn, surface changes, controller changes, and live per-player setting updates.
+    - Zero per-tick overhead (fully event-driven).

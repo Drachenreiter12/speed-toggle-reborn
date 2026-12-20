@@ -1,0 +1,10 @@
+{
+  "name": "speed-toggle-reborn",
+  "version": "1.0.0",
+  "factorio_version": "2.1",
+  "title": "Speed Toggle Reborn",
+  "author": "Drachenreiter12",
+  "homepage": "https://github.com/Drachenreiter12/speed-toggle-reborn",
+  "description": "A Factorio 2.1 remake of Speed Toggle / Casper's Speed Toggle (by 59thCasper). Cycle between 3 customizable player running speed multipliers using a hotkey (default Ctrl + Shift + S) or shortcut bar button. Uses invisible movement stickers instead of overwriting character_running_speed_modifier, so it stacks cleanly with exoskeletons, tiles, research, and mods like DoingThingsByHand without ever resetting when walking speed updates.",
+  "dependencies": ["base >= 2.1"]
+}
